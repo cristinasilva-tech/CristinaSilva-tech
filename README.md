@@ -1,5 +1,10 @@
-# 💫 About Me:
-Bacharel em Ciência da Computação.<br>Atuando como analista de BI<br><br>Criadora de conteúdo no instagram @tech.crissilva sobre tecnologia e  análise de dados
+# 💫 About Me:<br>
+Sou Bacharel em Ciências da Computação pela Universidade Metodista de São Paulo e atuo como Analista de Business Intelligence (BI), unindo técnica, estratégia e sensibilidade para transformar dados em decisões que geram impacto real.<br>
+Ao longo da minha trajetória, desenvolvi uma forte experiência na construção de dashboards e relatórios em Power BI, traduzindo informações complexas em insights claros e relevantes para apoiar a gestão operacional e executiva.<br>
+Trabalho com bases em SQL Server, garantindo que cada indicador e KPI conte uma história que realmente faça diferença para o negócio.<br>
+Acredito no poder dos dados para impulsionar resultados e abrir caminhos - especialmente em um universo onde a presença feminina ainda está em crescimento. Meu propósito é seguir contribuindo para uma análise de dados mais acessível, estratégica e humana.
+
+<br><br>Criadora de conteúdo no instagram @tech.crissilva sobre tecnologia e  análise de dados
 
 
 ## 🌐 Socials:
